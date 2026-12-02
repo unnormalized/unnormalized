@@ -1,4 +1,4 @@
-# unnormalized
+# unnormalized / [Tao S Chen](https://www.linkedin.com/in/taoseanchen/) 
 
 ## Merged pull requests
 
